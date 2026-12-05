@@ -7,6 +7,16 @@ Releases before 0.1.85 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.108] - 2026-12-05
+
+### Added
+- The footer carries the trading disclosure a company's website must show (`TradingDisclosure` from `@meddleware/ui` 0.1.48: "Meddleware is a
+  trading name of Meddleware Ltd, registered in England and Wales, company no. 17599393. Registered office: …" and a contact address), after
+  the copyright line, which now takes the trading name from `@meddleware/design-tokens` `notice.json`.
+
+### Changed
+- `@meddleware/ui` ^0.1.48 and `@meddleware/design-tokens` ^0.1.15.
+
 ## [0.1.107] - 2026-11-27
 
 - Documentation pass (workspace documentation standard): every file has a header and line-level comments, every declaration a doc comment; `CONTRIBUTING.md` is new. The files synced from `@meddleware/frontend-config` now carry that package's commented templates (`npx mw-sync --write`). The npm-publish workflow's "not configured" warning had a garbled word ("--provenanceing") and now reads "npm publishing is not configured". The built bundle is unchanged.

@@ -12,6 +12,7 @@ import {
   ColorModeControl,
   CopyableAddress,
   CopyrightLine,
+  TradingDisclosure,
   ExplorerLink,
   SidebarGroup,
   SidebarItem,
@@ -121,7 +122,9 @@ const title = computed(() => toolById(currentTool.value)?.name ?? (typeof route.
       <AppFooter variant="dark" :docs-url="DOCS_URL" :dev-url="DEV_URL">
         <template #start>
           <!-- The shared copyright notice: the Kopimi symbol, the year, the organisation and the statement. -->
-          <CopyrightLine symbol-variant="kopimi" organisation-name="Meddleware" rights-statement="jam" />
+          <CopyrightLine symbol-variant="kopimi" rights-statement="jam" />
+          <!-- Who runs the site, as company law asks: Meddleware Ltd's registered particulars and a contact address (design-tokens notice.json). -->
+          <TradingDisclosure />
         </template>
         <!-- The platform status, read from the public status service. -->
         <StatusWidget />
