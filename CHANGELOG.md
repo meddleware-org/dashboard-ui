@@ -7,6 +7,13 @@ Releases before 0.1.85 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.109] - 2026-12-06
+
+### Changed
+- The embedded tools are current: `@meddleware/sealed-storage-ui` ^0.0.55, `@meddleware/treasury-ui` ^0.0.34 (both with the trading
+  disclosure release of 2026-12-05) and `@meddleware/token-issuance-ui` ^0.0.53 (token-issuance-client 0.0.18). `minimatch` 11.0.10 in the
+  lock file (advisory; development tools only).
+
 ## [0.1.108] - 2026-12-05
 
 ### Added
