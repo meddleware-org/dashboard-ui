@@ -324,7 +324,7 @@ is baked and documented in `.env.example`, every variable the shell reads is doc
 
 ### F17 — Image pushes use long-lived registry tokens
 
-**Severity:** Low   **Disposition:** DEFERRED (maintainer: `OPERATOR_TASKS.md` "Image registry
+**Severity:** Low   **Disposition:** DEFERRED (FU-0009; maintainer: `OPERATOR_TASKS.md` "Image registry
 credentials"; the npm-side lockdown is "npm housekeeping")
 **Where:** repository secrets `QUAY_TOKEN`, `DOCKERHUB_TOKEN` (set 2026-09-02); the best-effort
 self-hosted `mirror-private` job (a digest-preserving copy of the published image) reads `PRIVATE_REGISTRY_*`, which are not set (the job fails without

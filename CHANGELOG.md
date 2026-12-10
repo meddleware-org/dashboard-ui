@@ -7,6 +7,8 @@ Releases before 0.1.85 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.110] - 2026-12-10
+
 ## [0.1.109] - 2026-12-06
 
 ### Changed
