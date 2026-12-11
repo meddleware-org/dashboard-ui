@@ -7,6 +7,10 @@ Releases before 0.1.85 are recorded in the git history only.
 
 ## [Unreleased]
 
+## [0.1.111] - 2026-12-10
+
+- Moves to the republished testnet packages (`@meddleware/access-gate-client` 0.0.17, `@meddleware/sealed-storage-client` 0.0.30, FU-0244), `@meddleware/frontend-config` 0.0.21 with the documentation lint on, and Playwright 1.66 (FU-0152); the CI font step no longer needs python3.
+
 ## [0.1.110] - 2026-12-10
 
 ## [0.1.109] - 2026-12-06
