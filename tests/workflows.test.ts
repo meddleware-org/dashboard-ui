@@ -30,11 +30,16 @@ describe('CI (node-ci.yml)', () => {
     'npm run build',
     'npm run check:csp',
     'npm run check:licenses',
-    'npm run test:e2e',
     'bash scripts/smoke.sh',
     'scan-type: fs',
   ])('runs %s', (step) => {
     expect(ci).toContain(step)
+  })
+
+  // The browser tests are the fleet's reusable workflow (frontend-config, FU-0025), pinned by a full commit hash like every action, run with the newer npm this app builds with.
+  it('runs the browser tests through the fleet reusable workflow, pinned by commit hash', () => {
+    expect(ci).toMatch(/uses: meddleware-org\/frontend-config\/\.github\/workflows\/browser-tests\.yml@[0-9a-f]{40} # v\d+\.\d+\.\d+/)
+    expect(ci).toMatch(/upgrade-npm: true/)
   })
 
   it('runs every script it names (no --if-present on a script that exists)', () => {
